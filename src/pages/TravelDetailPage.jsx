@@ -65,7 +65,7 @@ function TravelDetailPage() {
           <div className="trip-hero-card_content">
             <h1 className="trip-hero-card_title">{currentTrip.destination}</h1>
             <p className="trip-hero-card_dates">
-              {currentTrip.startDate} / {currentTrip.endDate}
+              {currentTrip.startDate} - {currentTrip.endDate}
             </p>
           </div>
         </div>
