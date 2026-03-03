@@ -26,7 +26,7 @@ const trips = [
       },
       {
         id: 3,
-        firstName: "Alessandro",
+        firstName: "Alessandra",
         lastName: "Ricci",
         taxCode: "RCCLSN85M01H501A",
         email: "ale.ricci@web.it",
